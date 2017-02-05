@@ -104,7 +104,7 @@ filter.by_year(["1999", "2005"])
 ## Response
 The response format is JSON by default. Results are provided as an array of objects with the following structure:
 
-Filtering well known quotes from movies like `Die Hard` and actors like `Bruce Willis`:
+Filtering well known quotes by **movies** like `Die Hard` and **actors** like `Bruce Willis`:
 ```ruby
 filter = MovieQuotes.new
 filter.by_movie("die hard").by_actor("bruce willis")
@@ -134,7 +134,7 @@ filter.results
 ]
 ```
 
-Filtering well known quotes from actors like `Al Pacino`:
+Filtering well known quotes by **actors** like `Al Pacino`:
 ```ruby
 filter = MovieQuotes.new
 filter.by_actor("al pacino")
@@ -263,7 +263,7 @@ filter.results
 ]
 ```
 
-Filtering well known quotes from movie categories like `crime` and `drama` and years `1976` and `1991`:
+Filtering well known quotes by movie **categories** like `crime` and `drama` and **years** `1976` and `1991`:
 ```ruby
 filter = MovieQuotes.new
 filter.by_category(["crime", "drama"]).by_year([1976, 1991])
@@ -431,6 +431,138 @@ filter.results
     "actor": {
       "name": "Peter Sellers",
       "slug": "peter-sellers"
+    }
+  }
+]
+```
+
+Filtering well known quotes having in their `content` the word **gun**:
+```ruby
+filter = MovieQuotes.new
+filter.by_category(["crime", "drama"]).by_year([1976, 1991])
+filter.results
+=> [
+  {
+    "content":"Yes, it used to be beautiful -- what with the rackets, whoring, guns.",
+    "year":1980,
+    "categories":[
+      "Romance",
+      "Crime",
+      "Drama"
+    ],
+    "movie":{
+      "title":"Atlantic City",
+      "slug":"atlantic-city"
+    },
+    "character":{
+      "name":"Lou Pascal",
+      "slug":"lou-pascal"
+    },
+    "actor":{
+      "name":"Burt Lancaster",
+      "slug":"burt-lancaster"
+    }
+  },
+  {
+    "content":"Leave the gun. Take the cannolis.",
+    "year":1972,
+    "categories":[
+      "Crime",
+      "Drama"
+    ],
+    "movie":{
+      "title":"The Godfather",
+      "slug":"the-godfather"
+    },
+    "character":{
+      "name":"Pete Clemenza",
+      "slug":"pete-clemenza"
+    },
+    "actor":{
+      "name":"Richard S. Castellano",
+      "slug":"richard-s-castellano"
+    }
+  },
+  {
+    "content":"There are only two things more beautiful than a good gun -- a Swiss watch and a woman from anywhere.",
+    "year":1948,
+    "categories":[
+      "Horror"
+    ],
+    "movie":{
+      "title":"Red River",
+      "slug":"red-river"
+    },
+    "character":{
+      "name":"Cherry Valance",
+      "slug":"cherry-valance"
+    },
+    "actor":{
+      "name":"John Ireland",
+      "slug":"john-ireland"
+    }
+  },
+  {
+    "content":"Government probably bred those things to kill black boys. First they sent in drugs, then they sent guns and now they're sending monsters in to kill us. They don't care man. We ain't killing each other fast enough. So they decided to speed up the process.",
+    "year":2011,
+    "categories":[
+      "Comedy",
+      "Action",
+      "Sci-Fi"
+    ],
+    "movie":{
+      "title":"Attack The Block ",
+      "slug":"attack-the-block"
+    },
+    "character":{
+      "name":"Moses",
+      "slug":"moses"
+    },
+    "actor":{
+      "name":"John Boyega",
+      "slug":"john-boyega"
+    }
+  },
+  {
+    "content":"What came first, the music or the misery? People worry about kids playing with guns, or watching violent videos, that some sort of culture of violence will take them over. Nobody worries about kids listening to thousands, literally thousands of songs about heartbreak, rejection, pain, misery and loss. Did I listen to pop music because I was miserable? Or was I miserable because I listened to pop music?",
+    "year":2000,
+    "categories":[
+      "Comedy",
+      "Drama",
+      "Musical"
+    ],
+    "movie":{
+      "title":"High Fidelity ",
+      "slug":"high-fidelity"
+    },
+    "character":{
+      "name":"Rob Gordon",
+      "slug":"rob-gordon"
+    },
+    "actor":{
+      "name":"John Cusack",
+      "slug":"john-cusack"
+    }
+  },
+  {
+    "content":"I don't really like guns. You shoot someone in the head three times and some pinche doctor will keep them alive.",
+    "year":2000,
+    "categories":[
+      "Thriller",
+      "Crime",
+      "Drama"
+    ],
+    "movie":{
+      "title":"Traffic ",
+      "slug":"traffic"
+    },
+    "character":{
+      "name":"Francisco Flores",
+      "slug":"francisco-flores"
+    },
+    "actor":{
+      "name":"Clifton Collins Jr.",
+      "slug":"clifton-collins-jr"
     }
   }
 ]
