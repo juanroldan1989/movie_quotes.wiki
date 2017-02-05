@@ -82,7 +82,7 @@ Quotes filtered by `movies`:
 filter.by_movie("the matrix")
 ```
 
-Since results are paginated by 20 items each page, quotes can also be filtered by `page`:
+Since results are paginated by **20** items each page, quotes can also be filtered by `page`:
 
 ```ruby
 filter.by_page(1)
