@@ -52,7 +52,7 @@ To retrieve well known quotes from movies, API methods available so far are:
 Quotes filtered by `actors`:
 
 ```ruby
-filter.by_movie("bruce willis")
+filter.by_actor("bruce willis")
 ```
 
 Quotes filtered by `categories` (genre):
