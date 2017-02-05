@@ -53,6 +53,8 @@ Quotes filtered by `actors`:
 
 ```ruby
 filter.by_actor("bruce willis")
+# or use the slug
+filter.by_actor("bruce-willis")
 ```
 
 Quotes filtered by `categories` (genre):
@@ -67,7 +69,7 @@ filter.by_category(["action", "crime", "drama"])
 Quotes filtered by `characters`:
 
 ```ruby
-filter.by_character("bruce willis")
+filter.by_character("morpheus")
 ```
 
 Quotes filtered by `content` or pieces of quotes:
@@ -108,6 +110,8 @@ Filtering well known quotes by **movies** like `Die Hard` and **actors** like `B
 ```ruby
 filter = MovieQuotes.new
 filter.by_movie("die hard").by_actor("bruce willis")
+# "slug" can also be used to make searches more accurate
+# filter.by_movie("die-hard").by_actor("bruce-willis")
 filter.results
 => [
   {
@@ -138,6 +142,8 @@ Filtering well known quotes by **actors** like `Al Pacino`:
 ```ruby
 filter = MovieQuotes.new
 filter.by_actor("al pacino")
+# "slug" can also be used to make searches more accurate
+# filter.by_actor("al-pacino")
 filter.results
 => [
   {
