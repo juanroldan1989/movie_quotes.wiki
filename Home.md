@@ -209,8 +209,8 @@ filter.results
       "Drama"
     ],
     "movie": {
-      "title": "The Godfather: Part Ii",
-      "slug": "the-godfather-part-ii-28821e96-247e-494f-a1ac-9db980393e5a"
+      "title": "The Godfather: Part II",
+      "slug": "the-godfather-part-ii"
     },
     "character": {
       "name": "Michael Corleone",
@@ -229,8 +229,8 @@ filter.results
       "Drama"
     ],
     "movie": {
-      "title": "The Godfather: Part Ii",
-      "slug": "the-godfather-part-ii-28821e96-247e-494f-a1ac-9db980393e5a"
+      "title": "The Godfather: Part II",
+      "slug": "the-godfather-part-ii"
     },
     "character": {
       "name": "Michael Corleone",
