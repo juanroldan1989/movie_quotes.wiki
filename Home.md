@@ -436,133 +436,133 @@ filter.results
 ]
 ```
 
-Filtering well known quotes having in their `content` the word **gun**:
+Filtering well known quotes having the word **gun** in their `content`:
 ```ruby
 filter = MovieQuotes.new
 filter.by_category(["crime", "drama"]).by_year([1976, 1991])
 filter.results
 => [
   {
-    "content":"Yes, it used to be beautiful -- what with the rackets, whoring, guns.",
-    "year":1980,
+    "content": "Yes, it used to be beautiful -- what with the rackets, whoring, guns.",
+    "year": 1980,
     "categories":[
       "Romance",
       "Crime",
       "Drama"
     ],
     "movie":{
-      "title":"Atlantic City",
-      "slug":"atlantic-city"
+      "title": "Atlantic City",
+      "slug": "atlantic-city"
     },
     "character":{
-      "name":"Lou Pascal",
-      "slug":"lou-pascal"
+      "name": "Lou Pascal",
+      "slug": "lou-pascal"
     },
     "actor":{
-      "name":"Burt Lancaster",
-      "slug":"burt-lancaster"
+      "name": "Burt Lancaster",
+      "slug": "burt-lancaster"
     }
   },
   {
-    "content":"Leave the gun. Take the cannolis.",
-    "year":1972,
+    "content": "Leave the gun. Take the cannolis.",
+    "year": 1972,
     "categories":[
       "Crime",
       "Drama"
     ],
     "movie":{
-      "title":"The Godfather",
-      "slug":"the-godfather"
+      "title": "The Godfather",
+      "slug": "the-godfather"
     },
     "character":{
-      "name":"Pete Clemenza",
-      "slug":"pete-clemenza"
+      "name": "Pete Clemenza",
+      "slug": "pete-clemenza"
     },
     "actor":{
-      "name":"Richard S. Castellano",
-      "slug":"richard-s-castellano"
+      "name": "Richard S. Castellano",
+      "slug": "richard-s-castellano"
     }
   },
   {
-    "content":"There are only two things more beautiful than a good gun -- a Swiss watch and a woman from anywhere.",
-    "year":1948,
+    "content": "There are only two things more beautiful than a good gun -- a Swiss watch and a woman from anywhere.",
+    "year": 1948,
     "categories":[
       "Horror"
     ],
     "movie":{
-      "title":"Red River",
-      "slug":"red-river"
+      "title": "Red River",
+      "slug": "red-river"
     },
     "character":{
-      "name":"Cherry Valance",
-      "slug":"cherry-valance"
+      "name": "Cherry Valance",
+      "slug": "cherry-valance"
     },
     "actor":{
-      "name":"John Ireland",
-      "slug":"john-ireland"
+      "name": "John Ireland",
+      "slug": "john-ireland"
     }
   },
   {
-    "content":"Government probably bred those things to kill black boys. First they sent in drugs, then they sent guns and now they're sending monsters in to kill us. They don't care man. We ain't killing each other fast enough. So they decided to speed up the process.",
-    "year":2011,
+    "content": "Government probably bred those things to kill black boys. First they sent in drugs, then they sent guns and now they're sending monsters in to kill us. They don't care man. We ain't killing each other fast enough. So they decided to speed up the process.",
+    "year": 2011,
     "categories":[
       "Comedy",
       "Action",
       "Sci-Fi"
     ],
     "movie":{
-      "title":"Attack The Block ",
-      "slug":"attack-the-block"
+      "title": "Attack The Block ",
+      "slug": "attack-the-block"
     },
     "character":{
-      "name":"Moses",
-      "slug":"moses"
+      "name": "Moses",
+      "slug": "moses"
     },
     "actor":{
-      "name":"John Boyega",
-      "slug":"john-boyega"
+      "name": "John Boyega",
+      "slug": "john-boyega"
     }
   },
   {
-    "content":"What came first, the music or the misery? People worry about kids playing with guns, or watching violent videos, that some sort of culture of violence will take them over. Nobody worries about kids listening to thousands, literally thousands of songs about heartbreak, rejection, pain, misery and loss. Did I listen to pop music because I was miserable? Or was I miserable because I listened to pop music?",
-    "year":2000,
+    "content": "What came first, the music or the misery? People worry about kids playing with guns, or watching violent videos, that some sort of culture of violence will take them over. Nobody worries about kids listening to thousands, literally thousands of songs about heartbreak, rejection, pain, misery and loss. Did I listen to pop music because I was miserable? Or was I miserable because I listened to pop music?",
+    "year": 2000,
     "categories":[
       "Comedy",
       "Drama",
       "Musical"
     ],
     "movie":{
-      "title":"High Fidelity ",
-      "slug":"high-fidelity"
+      "title": "High Fidelity ",
+      "slug": "high-fidelity"
     },
     "character":{
-      "name":"Rob Gordon",
-      "slug":"rob-gordon"
+      "name": "Rob Gordon",
+      "slug": "rob-gordon"
     },
     "actor":{
-      "name":"John Cusack",
-      "slug":"john-cusack"
+      "name": "John Cusack",
+      "slug": "john-cusack"
     }
   },
   {
-    "content":"I don't really like guns. You shoot someone in the head three times and some pinche doctor will keep them alive.",
-    "year":2000,
+    "content": "I don't really like guns. You shoot someone in the head three times and some pinche doctor will keep them alive.",
+    "year": 2000,
     "categories":[
       "Thriller",
       "Crime",
       "Drama"
     ],
     "movie":{
-      "title":"Traffic ",
-      "slug":"traffic"
+      "title": "Traffic ",
+      "slug": "traffic"
     },
     "character":{
-      "name":"Francisco Flores",
-      "slug":"francisco-flores"
+      "name": "Francisco Flores",
+      "slug": "francisco-flores"
     },
     "actor":{
-      "name":"Clifton Collins Jr.",
-      "slug":"clifton-collins-jr"
+      "name": "Clifton Collins Jr.",
+      "slug": "clifton-collins-jr"
     }
   }
 ]
