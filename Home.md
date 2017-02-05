@@ -44,7 +44,7 @@ Once applied all the filters you need, make the API call to get the quotes:
 filter.results
 ```
 
-#### API Methods
+## API Methods
 All methods are `chainable`, they can be applied one after another to conform the desired request.
 
 To retrieve well known quotes from movies, API methods available so far are:
@@ -93,15 +93,18 @@ filter.by_page("1")
 Quotes filtered by `years`:
 ```ruby
 filter.by_year(1999)
-# or
+
+# "OR" behavior when multiple years are applied
 filter.by_year([1999, 2005])
-# or
+
+# "OR" behavior when multiple years are applied
 filter.by_year(["1999", "2005"])
 ```
 
 ## Response
 The response format is JSON by default. Results are provided as an array of objects with the following structure:
 
+Filtering well known quotes from movies like `Die Hard` and actors like `Bruce Willis`:
 ```ruby
 filter = MovieQuotes.new
 filter.by_movie("die hard").by_actor("bruce willis")
@@ -126,6 +129,135 @@ filter.results
     "actor": {
       "name": "Bruce Willis",
       "slug": "bruce-willis"
+    }
+  }
+]
+```
+
+Filtering well known quotes from actors like `Al Pacino`:
+```ruby
+filter = MovieQuotes.new
+filter.by_actor("al pacino")
+filter.results
+=> [
+  {
+    "id": 59,
+    "content": "Keep your friends close, but your enemies closer.",
+    "year": 1974,
+    "categories": [
+      "Crime",
+      "Drama"
+      ],
+    "movie": {
+      "title": "The Godfather Part Ii",
+      "slug": "the-godfather-part-ii"
+    },
+    "character": {
+      "name": "Michael Corleone",
+      "slug": "michael-corleone"
+    },
+    "actor": {
+      "name": "Al Pacino",
+      "slug": "al-pacino"
+    }
+  },
+  {
+    "content": "Say 'hello' to my little friend!",
+    "year": 1983,
+    "categories": [
+      "Crime",
+      "Drama"
+    ],
+    "movie": {
+      "title": "Scarface",
+      "slug": "scarface"
+    },
+    "character": {
+      "name": "Tony Montana",
+      "slug": "tony-montana"
+    },
+    "actor": {
+      "name": "Al Pacino",
+      "slug": "al-pacino"
+    }
+  },
+  {
+    "content": "Attica! Attica!",
+    "year": 1975,
+    "categories": [
+      "Crime",
+      "Drama"
+    ],
+    "movie": {
+      "title": "Dog Day Afternoon",
+      "slug": "dog-day-afternoon"
+    },
+    "character": {
+      "name": "Sonny Wortzik",
+      "slug": "sonny-wortzik"
+    },
+    "actor": {
+      "name": "Al Pacino",
+      "slug": "al-pacino"
+    }
+  },
+  {
+    "content": "I know it was you, Fredo. You broke my heart. You broke my heart.",
+    "year": 1974,
+    "categories": [
+      "Crime",
+      "Drama"
+    ],
+    "movie": {
+      "title": "The Godfather: Part Ii",
+      "slug": "the-godfather-part-ii-28821e96-247e-494f-a1ac-9db980393e5a"
+    },
+    "character": {
+      "name": "Michael Corleone",
+      "slug": "michael-corleone"
+    },
+    "actor": {
+      "name": "Al Pacino",
+      "slug": "al-pacino"
+    }
+  },
+  {
+    "content": "Keep your friends close, but your enemies closer.",
+    "year": 1974,
+    "categories": [
+      "Crime",
+      "Drama"
+    ],
+    "movie": {
+      "title": "The Godfather: Part Ii",
+      "slug": "the-godfather-part-ii-28821e96-247e-494f-a1ac-9db980393e5a"
+    },
+    "character": {
+      "name": "Michael Corleone",
+      "slug": "michael-corleone"
+    },
+    "actor": {
+      "name": "Al Pacino",
+      "slug": "al-pacino"
+    }
+  },
+  {
+    "content": "Hoo-ah!",
+    "year": 1992,
+    "categories": [
+      "Drama"
+    ],
+    "movie": {
+      "title": "Scent Of A Woman",
+      "slug": "scent-of-a-woman"
+    },
+    "character": {
+      "name": "Lt. Col. Frank Slade",
+      "slug": "lt-col-frank-slade"
+    },
+    "actor": {
+      "name": "Al Pacino",
+      "slug": "al-pacino"
     }
   }
 ]
