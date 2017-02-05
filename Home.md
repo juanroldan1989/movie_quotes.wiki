@@ -439,7 +439,7 @@ filter.results
 Filtering well known quotes having the word **gun** in their `content`:
 ```ruby
 filter = MovieQuotes.new
-filter.by_category(["crime", "drama"]).by_year([1976, 1991])
+filter.by_content("gun")
 filter.results
 => [
   {
