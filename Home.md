@@ -115,8 +115,6 @@ Filtering well known quotes by **movies** like `Die Hard` and **actors** like `B
 ```ruby
 filter = MovieQuotes.new
 filter.by_movie("die hard").by_actor("bruce willis")
-# "slug" can also be used to make searches more accurate
-# filter.by_movie("die-hard").by_actor("bruce-willis")
 filter.results
 => [
   {
@@ -146,6 +144,14 @@ filter.results
 ```
 
 Filtering well known quotes by **actors** like `Al Pacino`:
+
+<div align="left">
+  <img width="100" src="https://i.ytimg.com/vi/a_z4IuxAqpE/maxresdefault.jpg" alt="movie_quotes" />
+  <img width="100" src="https://i.ytimg.com/vi/a_z4IuxAqpE/maxresdefault.jpg" alt="movie_quotes" />
+  <img width="100" src="https://i.ytimg.com/vi/a_z4IuxAqpE/maxresdefault.jpg" alt="movie_quotes" />
+  <img width="100" src="https://i.ytimg.com/vi/a_z4IuxAqpE/maxresdefault.jpg" alt="movie_quotes" />
+</div>
+
 ```ruby
 filter = MovieQuotes.new
 filter.by_actor("al pacino")
@@ -154,123 +160,134 @@ filter.by_actor("al pacino")
 filter.results
 => [
   {
-    "id": 59,
-    "content": "Keep your friends close, but your enemies closer.",
-    "year": 1974,
-    "categories": [
-      "Crime",
-      "Drama"
-      ],
-    "movie": {
-      "title": "The Godfather Part Ii",
-      "slug": "the-godfather-part-ii"
-    },
-    "character": {
-      "name": "Michael Corleone",
-      "slug": "michael-corleone"
-    },
-    "actor": {
-      "name": "Al Pacino",
-      "slug": "al-pacino"
-    }
-  },
-  {
-    "content": "Say 'hello' to my little friend!",
-    "year": 1983,
-    "categories": [
+    "content":"Keep your friends close, but your enemies closer.",
+    "year":1974,
+    "categories":[
       "Crime",
       "Drama"
     ],
-    "movie": {
-      "title": "Scarface",
-      "slug": "scarface"
+    "image_large_url":"https://i.ytimg.com/vi/DfHJDLoGInM/hqdefault.jpg",
+    "image_thumb_url":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHyFYb7t8Qoniyea8IlFDvte0hvB8wzPBQWenC8hV_oMUudfiWlAzDEXgW",
+    "movie":{
+      "title":"The Godfather Part Ii",
+      "slug":"the-godfather-part-ii"
     },
-    "character": {
-      "name": "Tony Montana",
-      "slug": "tony-montana"
+    "character":{
+      "name":"Michael Corleone",
+      "slug":"michael-corleone"
     },
-    "actor": {
-      "name": "Al Pacino",
-      "slug": "al-pacino"
+    "actor":{
+      "name":"Al Pacino",
+      "slug":"al-pacino"
     }
   },
   {
-    "content": "Attica! Attica!",
-    "year": 1975,
-    "categories": [
+    "content":"Say 'hello' to my little friend!",
+    "year":1983,
+    "categories":[
       "Crime",
       "Drama"
     ],
-    "movie": {
-      "title": "Dog Day Afternoon",
-      "slug": "dog-day-afternoon"
+    "image_large_url":"https://i.ytimg.com/vi/a_z4IuxAqpE/maxresdefault.jpg",
+    "image_thumb_url":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiQEnHHPSvib02Te1fLCBaEyzMlkpK1Fomc7wFwu0lt6FZxv-gUavr6XeA",
+    "movie":{
+      "title":"Scarface",
+      "slug":"scarface"
     },
-    "character": {
-      "name": "Sonny Wortzik",
-      "slug": "sonny-wortzik"
+    "character":{
+      "name":"Tony Montana",
+      "slug":"tony-montana"
     },
-    "actor": {
-      "name": "Al Pacino",
-      "slug": "al-pacino"
+    "actor":{
+      "name":"Al Pacino",
+      "slug":"al-pacino"
     }
   },
   {
-    "content": "I know it was you, Fredo. You broke my heart. You broke my heart.",
-    "year": 1974,
-    "categories": [
+    "content":"Attica! Attica!",
+    "year":1975,
+    "categories":[
       "Crime",
       "Drama"
     ],
-    "movie": {
-      "title": "The Godfather: Part II",
-      "slug": "the-godfather-part-ii"
+    "image_large_url":"https://i.ytimg.com/vi/3Bw1a_O2m48/hqdefault.jpg",
+    "image_thumb_url":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_KsKyBtUFczLtAAQ3FbI3r6GeZcJNRQwyzIhADEBCU641nS5mKSvb7Uc7",
+    "movie":{
+      "title":"Dog Day Afternoon",
+      "slug":"dog-day-afternoon"
     },
-    "character": {
-      "name": "Michael Corleone",
-      "slug": "michael-corleone"
+    "character":{
+      "name":"Sonny Wortzik",
+      "slug":"sonny-wortzik"
     },
-    "actor": {
-      "name": "Al Pacino",
-      "slug": "al-pacino"
+    "actor":{
+      "name":"Al Pacino",
+      "slug":"al-pacino"
     }
   },
   {
-    "content": "Keep your friends close, but your enemies closer.",
-    "year": 1974,
-    "categories": [
+    "content":"I know it was you, Fredo. You broke my heart. You broke my heart.",
+    "year":1974,
+    "categories":[
       "Crime",
       "Drama"
     ],
-    "movie": {
-      "title": "The Godfather: Part II",
-      "slug": "the-godfather-part-ii"
+    "image_large_url":"https://i.ytimg.com/vi/DjUOBVAbGhQ/maxresdefault.jpg",
+    "image_thumb_url":"https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmMdvXj_n5yv35xvfK1HniKaYEK6b0QE9HUxMjKmrRc2qp0GOy22OcZq8",
+    "movie":{
+      "title":"The Godfather: Part Ii",
+      "slug":"the-godfather-part-ii-1b8f0ac8-2fee-4b93-9db7-41b101fbd6bc"
     },
-    "character": {
-      "name": "Michael Corleone",
-      "slug": "michael-corleone"
+    "character":{
+      "name":"Michael Corleone",
+      "slug":"michael-corleone"
     },
-    "actor": {
-      "name": "Al Pacino",
-      "slug": "al-pacino"
+    "actor":{
+      "name":"Al Pacino",
+      "slug":"al-pacino"
     }
   },
   {
-    "content": "Hoo-ah!",
-    "year": 1992,
-    "categories": [
+    "content":"Keep your friends close, but your enemies closer.",
+    "year":1974,
+    "categories":[
+      "Crime",
       "Drama"
     ],
-    "movie": {
-      "title": "Scent Of A Woman",
-      "slug": "scent-of-a-woman"
+    "image_large_url":"https://i.ytimg.com/vi/DfHJDLoGInM/hqdefault.jpg",
+    "image_thumb_url":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHyFYb7t8Qoniyea8IlFDvte0hvB8wzPBQWenC8hV_oMUudfiWlAzDEXgW",
+    "movie":{
+      "title":"The Godfather: Part Ii",
+      "slug":"the-godfather-part-ii-1b8f0ac8-2fee-4b93-9db7-41b101fbd6bc"
     },
-    "character": {
-      "name": "Lt. Col. Frank Slade",
-      "slug": "lt-col-frank-slade"
+    "character":{
+      "name":"Michael Corleone",
+      "slug":"michael-corleone"
     },
-    "actor": {
-      "name": "Al Pacino",
-      "slug": "al-pacino"
+    "actor":{
+      "name":"Al Pacino",
+      "slug":"al-pacino"
+    }
+  },
+  {
+    "content":"Hoo-ah!",
+    "year":1992,
+    "categories":[
+      "Drama"
+    ],
+    "image_large_url":"https://i.ytimg.com/vi/7oXtISrMwVc/maxresdefault.jpg",
+    "image_thumb_url":"https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRZNSQQDNYBTI5-0m_dayn1FWFu3_zlJd4_kNKkq48yiQ62vlWUH9Nl8G7",
+    "movie":{
+      "title":"Scent Of A Woman",
+      "slug":"scent-of-a-woman"
+    },
+    "character":{
+      "name":"Lt. Col. Frank Slade",
+      "slug":"lt-col-frank-slade"
+    },
+    "actor":{
+      "name":"Al Pacino",
+      "slug":"al-pacino"
     }
   }
 ]
