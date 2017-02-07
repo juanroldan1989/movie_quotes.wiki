@@ -106,6 +106,10 @@ filter.by_year(["1999", "2005"])
 ## Response
 The response format is JSON by default. Results are provided as an array of objects with the following structure:
 
+<div align="left">
+  <img src="https://i.ytimg.com/vi/YfpDSNNgYhI/hqdefault.jpg" alt="movie_quotes die hard" />
+</div>
+
 Filtering well known quotes by **movies** like `Die Hard` and **actors** like `Bruce Willis`:
 ```ruby
 filter = MovieQuotes.new
@@ -122,6 +126,8 @@ filter.results
       "Crime",
       "Action"
     ],
+    "image_large_url": "https://i.ytimg.com/vi/YfpDSNNgYhI/hqdefault.jpg",
+    "image_thumb_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRlniyMNhCV4h8UF9zn6Lka4s-OTU_j7Br43Kp5OR7eGljOAIpDXKystfQ",
     "movie": {
       "title": "Die Hard",
       "slug": "die-hard"
