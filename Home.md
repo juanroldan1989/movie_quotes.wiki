@@ -484,133 +484,60 @@ filter.results
 ]
 ```
 
-Filtering well known quotes having the word **gun** in their `content`:
+Filtering well known quotes by **characters** like `Harry Callahan`:
+
+<div align="left">
+  <img src="https://i.ytimg.com/vi/n_SU-cJFRjs/hqdefault.jpg" alt="movie_quotes" />
+</div>
+
 ```ruby
 filter = MovieQuotes.new
-filter.by_content("gun")
+filter.by_character("harry callahan")
 filter.results
 => [
   {
-    "content": "Yes, it used to be beautiful -- what with the rackets, whoring, guns.",
-    "year": 1980,
+    "content":"Go ahead, make my day.",
+    "year":1983,
     "categories":[
-      "Romance",
-      "Crime",
-      "Drama"
+      "Thriller",
+      "Action"
     ],
+    "image_large_url":"https://i.ytimg.com/vi/n_SU-cJFRjs/hqdefault.jpg",
+    "image_thumb_url":"https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQn33w-E743mL3L-ar6uI9vzE9Nu8wRE_d8UkQsDcT5vCpjWUH5TfP6szOA",
     "movie":{
-      "title": "Atlantic City",
-      "slug": "atlantic-city"
+      "title":"Sudden Impact",
+      "slug":"sudden-impact"
     },
     "character":{
-      "name": "Lou Pascal",
-      "slug": "lou-pascal"
+      "name":"Harry Callahan",
+      "slug":"harry-callahan"
     },
     "actor":{
-      "name": "Burt Lancaster",
-      "slug": "burt-lancaster"
+      "name":"Clint Eastwood",
+      "slug":"clint-eastwood"
     }
   },
   {
-    "content": "Leave the gun. Take the cannolis.",
-    "year": 1972,
-    "categories":[
-      "Crime",
-      "Drama"
-    ],
-    "movie":{
-      "title": "The Godfather",
-      "slug": "the-godfather"
-    },
-    "character":{
-      "name": "Pete Clemenza",
-      "slug": "pete-clemenza"
-    },
-    "actor":{
-      "name": "Richard S. Castellano",
-      "slug": "richard-s-castellano"
-    }
-  },
-  {
-    "content": "There are only two things more beautiful than a good gun -- a Swiss watch and a woman from anywhere.",
-    "year": 1948,
-    "categories":[
-      "Horror"
-    ],
-    "movie":{
-      "title": "Red River",
-      "slug": "red-river"
-    },
-    "character":{
-      "name": "Cherry Valance",
-      "slug": "cherry-valance"
-    },
-    "actor":{
-      "name": "John Ireland",
-      "slug": "john-ireland"
-    }
-  },
-  {
-    "content": "Government probably bred those things to kill black boys. First they sent in drugs, then they sent guns and now they're sending monsters in to kill us. They don't care man. We ain't killing each other fast enough. So they decided to speed up the process.",
-    "year": 2011,
-    "categories":[
-      "Comedy",
-      "Action",
-      "Sci-Fi"
-    ],
-    "movie":{
-      "title": "Attack The Block ",
-      "slug": "attack-the-block"
-    },
-    "character":{
-      "name": "Moses",
-      "slug": "moses"
-    },
-    "actor":{
-      "name": "John Boyega",
-      "slug": "john-boyega"
-    }
-  },
-  {
-    "content": "What came first, the music or the misery? People worry about kids playing with guns, or watching violent videos, that some sort of culture of violence will take them over. Nobody worries about kids listening to thousands, literally thousands of songs about heartbreak, rejection, pain, misery and loss. Did I listen to pop music because I was miserable? Or was I miserable because I listened to pop music?",
-    "year": 2000,
-    "categories":[
-      "Comedy",
-      "Drama",
-      "Musical"
-    ],
-    "movie":{
-      "title": "High Fidelity ",
-      "slug": "high-fidelity"
-    },
-    "character":{
-      "name": "Rob Gordon",
-      "slug": "rob-gordon"
-    },
-    "actor":{
-      "name": "John Cusack",
-      "slug": "john-cusack"
-    }
-  },
-  {
-    "content": "I don't really like guns. You shoot someone in the head three times and some pinche doctor will keep them alive.",
-    "year": 2000,
+    "content":"You've got to ask yourself one question: 'Do I feel lucky?' Well, do ya, punk?",
+    "year":1971,
     "categories":[
       "Thriller",
       "Crime",
-      "Drama"
+      "Action"
     ],
+    "image_large_url":"https://i.ytimg.com/vi/8Xjr2hnOHiM/maxresdefault.jpg",
+    "image_thumb_url":"https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTgtJip8s8q3PZ2O9mxmpVwMBsndKmFKAVJ--Oca1b6WlznU8BpTUD-Xg4",
     "movie":{
-      "title": "Traffic ",
-      "slug": "traffic"
+      "title":"Dirty Harry",
+      "slug":"dirty-harry"
     },
     "character":{
-      "name": "Francisco Flores",
-      "slug": "francisco-flores"
+      "name":"Harry Callahan",
+      "slug":"harry-callahan"
     },
     "actor":{
-      "name": "Clifton Collins Jr.",
-      "slug": "clifton-collins-jr"
+      "name":"Clint Eastwood",
+      "slug":"clint-eastwood"
     }
   }
 ]
