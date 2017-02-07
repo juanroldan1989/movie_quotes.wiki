@@ -146,10 +146,10 @@ filter.results
 Filtering well known quotes by **actors** like `Al Pacino`:
 
 <div align="left">
-  <img width="100" src="https://i.ytimg.com/vi/a_z4IuxAqpE/maxresdefault.jpg" alt="movie_quotes" />
-  <img width="100" src="https://i.ytimg.com/vi/a_z4IuxAqpE/maxresdefault.jpg" alt="movie_quotes" />
-  <img width="100" src="https://i.ytimg.com/vi/a_z4IuxAqpE/maxresdefault.jpg" alt="movie_quotes" />
-  <img width="100" src="https://i.ytimg.com/vi/a_z4IuxAqpE/maxresdefault.jpg" alt="movie_quotes" />
+  <img width="120" src="https://i.ytimg.com/vi/a_z4IuxAqpE/maxresdefault.jpg" alt="movie_quotes" />
+  <img width="120" src="https://i.ytimg.com/vi/a_z4IuxAqpE/maxresdefault.jpg" alt="movie_quotes" />
+  <img width="120" src="https://i.ytimg.com/vi/a_z4IuxAqpE/maxresdefault.jpg" alt="movie_quotes" />
+  <img width="120" src="https://i.ytimg.com/vi/a_z4IuxAqpE/maxresdefault.jpg" alt="movie_quotes" />
 </div>
 
 ```ruby
