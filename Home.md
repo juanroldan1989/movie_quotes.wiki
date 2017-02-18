@@ -103,6 +103,13 @@ filter.by_year([1999, 2005])
 filter.by_year(["1999", "2005"])
 ```
 
+Quotes filtered by `rating` (from `1`(worst) to `5`(best)):
+```ruby
+filter.by_rating(5)
+#or
+filter.by_rating("5")
+```
+
 ## Response
 The response format is JSON by default. Results are provided as an array of objects with the following structure:
 
