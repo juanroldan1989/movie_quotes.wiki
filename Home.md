@@ -126,6 +126,7 @@ filter.results
 => [
   {
     "content": "Yippie-ki-yay, motherfucker!",
+    "rating": 5,
     "year": 1988,
     "categories": [
       "Thriller",
@@ -165,6 +166,7 @@ filter.results
 => [
   {
     "content":"Keep your friends close, but your enemies closer.",
+    "rating": 5,
     "year":1974,
     "categories":[
       "Crime",
@@ -187,6 +189,7 @@ filter.results
   },
   {
     "content":"Say 'hello' to my little friend!",
+    "rating": 5,
     "year":1983,
     "categories":[
       "Crime",
@@ -209,6 +212,7 @@ filter.results
   },
   {
     "content":"Attica! Attica!",
+    "rating": 2,
     "year":1975,
     "categories":[
       "Crime",
@@ -231,6 +235,7 @@ filter.results
   },
   {
     "content":"I know it was you, Fredo. You broke my heart. You broke my heart.",
+    "rating": 4,
     "year":1974,
     "categories":[
       "Crime",
@@ -253,6 +258,7 @@ filter.results
   },
   {
     "content":"Keep your friends close, but your enemies closer.",
+    "rating": 5,
     "year":1974,
     "categories":[
       "Crime",
@@ -275,6 +281,7 @@ filter.results
   },
   {
     "content":"Hoo-ah!",
+    "rating": 3,
     "year":1992,
     "categories":[
       "Drama"
@@ -310,6 +317,7 @@ filter.results
 => [
   {
     "content":"You talkin' to me?",
+    "rating": 5,
     "year":1976,
     "categories":[
       "Crime",
@@ -332,6 +340,7 @@ filter.results
   },
   {
     "content":"A census taker once tried to test me. I ate his liver with some fava beans and a nice Chianti.",
+    "rating": 5,
     "year":1991,
     "categories":[
       "Thriller",
@@ -355,6 +364,7 @@ filter.results
   },
   {
     "content":"I do wish we could chat longer, but I'm having an old friend for dinner.",
+    "rating": 5,
     "year":1991,
     "categories":[
       "Thriller",
@@ -378,6 +388,7 @@ filter.results
   },
   {
     "content":"I'm as mad as hell, and I'm not going to take this anymore!",
+    "rating": 5,
     "year":1976,
     "categories":[
       "Biography",
@@ -400,6 +411,7 @@ filter.results
   },
   {
     "content":"Yo, Adrian!",
+    "rating": 5,
     "year":1976,
     "categories":[
       "Sport",
@@ -422,6 +434,7 @@ filter.results
   },
   {
     "content":"Follow the money.",
+    "rating": 2,
     "year":1976,
     "categories":[
       "History",
@@ -445,6 +458,7 @@ filter.results
   },
   {
     "content":"Why don't you go outside and jerk yourself a soda?",
+    "rating": 1,
     "year":1991,
     "categories":[
       "Family",
@@ -468,6 +482,7 @@ filter.results
   },
   {
     "content":"Does your dog bite?",
+    "rating": 3,
     "year":1976,
     "categories":[
       "Comedy",
@@ -504,6 +519,7 @@ filter.results
 => [
   {
     "content":"Go ahead, make my day.",
+    "rating": 5,
     "year":1983,
     "categories":[
       "Thriller",
@@ -526,6 +542,7 @@ filter.results
   },
   {
     "content":"You've got to ask yourself one question: 'Do I feel lucky?' Well, do ya, punk?",
+    "rating": 5,
     "year":1971,
     "categories":[
       "Thriller",
