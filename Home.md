@@ -103,11 +103,11 @@ filter.by_year([1999, 2005])
 filter.by_year(["1999", "2005"])
 ```
 
-Quotes filtered by `rating` (from `1`(worst) to `5`(best)):
+Quotes filtered by `rating` (from `1`(worst) to `10`(best)):
 ```ruby
-filter.by_rating(5)
+filter.by_rating(10)
 #or
-filter.by_rating("5")
+filter.by_rating("10")
 ```
 
 ## Response
