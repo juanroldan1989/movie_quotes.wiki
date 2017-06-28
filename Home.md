@@ -106,7 +106,7 @@ filter.by_year(["1999", "2005"])
 Quotes filtered by `rating` (from `1`(worst) to `10`(best)):
 ```ruby
 filter.by_rating(10)
-#or
+# or
 filter.by_rating("10")
 ```
 
