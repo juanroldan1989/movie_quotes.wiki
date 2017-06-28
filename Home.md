@@ -110,6 +110,22 @@ filter.by_rating(10)
 filter.by_rating("10")
 ```
 
+Quotes fetched `randomly`:
+```ruby
+# A single quote is picked randomly and returned to client.
+filter.by_random
+
+# or 
+# A single quote is picked randomly and returned to client.
+filter.by_random(1)
+filter.by_random("1")
+
+# or
+# Four quotes are picked randomly and returned to client.
+filter.by_random(4)
+filter.by_random("4")
+```
+
 ## Response
 The response format is JSON by default. Results are provided as an array of objects with the following structure:
 
